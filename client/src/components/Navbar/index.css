@@ -1,0 +1,8 @@
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #1a1a2e; color: #fff; }
+.navbar-brand { font-size: 1.4rem; font-weight: 700; color: #7c3aed; text-decoration: none; }
+.navbar-links { display: flex; align-items: center; gap: 1.5rem; }
+.nav-link { color: #ccc; text-decoration: none; display: flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+.nav-link:hover { color: #7c3aed; }
+.nav-user { color: #aaa; font-size: 0.9rem; }
+.nav-logout { background: none; border: 1px solid #555; color: #ccc; padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 0.3rem; }
+.nav-logout:hover { border-color: #7c3aed; color: #7c3aed; }

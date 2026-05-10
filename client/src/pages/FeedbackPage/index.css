@@ -1,0 +1,18 @@
+.feedback-page { padding: 2rem; max-width: 900px; margin: 0 auto; }
+.feedback-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.feedback-header h1 { color: #fff; font-size: 1.5rem; }
+.overall-score { display: flex; align-items: baseline; gap: 0.3rem; }
+.score-big { font-size: 3rem; font-weight: 700; color: #7c3aed; }
+.score-label { font-size: 1.2rem; color: #999; }
+.score-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.feedback-sections { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2rem; }
+.feedback-section { background: #1e1e3a; border-radius: 12px; padding: 1.5rem; }
+.feedback-section h2 { color: #fff; font-size: 1.1rem; margin-bottom: 0.8rem; }
+.feedback-section ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.feedback-section li { color: #ccc; padding-left: 1.2rem; position: relative; }
+.feedback-section li::before { content: '•'; position: absolute; left: 0; color: #7c3aed; }
+.feedback-section p { color: #ccc; line-height: 1.6; }
+.feedback-actions { display: flex; gap: 1rem; }
+.feedback-actions button { padding: 0.7rem 1.5rem; border-radius: 8px; border: none; cursor: pointer; }
+.feedback-actions button:first-child { background: #333; color: #ccc; }
+.feedback-actions button:last-child { background: #7c3aed; color: #fff; }

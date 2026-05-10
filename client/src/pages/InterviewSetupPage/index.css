@@ -1,0 +1,27 @@
+.setup-page { padding: 2rem; max-width: 700px; margin: 0 auto; }
+.setup-page h1 { color: #fff; margin-bottom: 0.5rem; }
+.setup-steps { display: flex; gap: 0.5rem; margin-bottom: 2rem; }
+.step-indicator { padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; background: #252540; color: #999; }
+.step-indicator.active { background: #7c3aed; color: #fff; }
+.step-indicator.done { background: #22c55e; color: #fff; }
+.setup-card { background: #1e1e3a; border-radius: 12px; padding: 2rem; }
+.setup-card h2 { color: #fff; margin-bottom: 1rem; }
+.role-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+.role-option { background: #252540; border: 2px solid transparent; border-radius: 8px; padding: 1rem; cursor: pointer; color: #ccc; text-align: center; transition: all 0.2s; }
+.role-option:hover { border-color: #7c3aed; }
+.role-option.selected { border-color: #7c3aed; background: rgba(124, 58, 237, 0.1); color: #fff; }
+.difficulty-grid { display: flex; gap: 1rem; }
+.difficulty-option { flex: 1; background: #252540; border: 2px solid transparent; border-radius: 8px; padding: 1.2rem; cursor: pointer; text-align: center; color: #ccc; }
+.difficulty-option:hover { border-color: #7c3aed; }
+.difficulty-option.selected { border-color: #7c3aed; background: rgba(124, 58, 237, 0.1); color: #fff; }
+.difficulty-option .count { font-size: 1.5rem; font-weight: 700; color: #7c3aed; }
+.upload-area { border: 2px dashed #555; border-radius: 12px; padding: 2rem; text-align: center; cursor: pointer; color: #999; transition: border-color 0.2s; }
+.upload-area:hover { border-color: #7c3aed; }
+.upload-area.has-file { border-color: #22c55e; }
+.upload-area input { display: none; }
+.resume-info { color: #22c55e; font-weight: 600; }
+.setup-nav { display: flex; justify-content: space-between; margin-top: 1.5rem; }
+.nav-btn { padding: 0.7rem 1.5rem; border-radius: 8px; border: none; cursor: pointer; font-size: 0.95rem; }
+.nav-btn.back { background: #333; color: #ccc; }
+.nav-btn.next { background: #7c3aed; color: #fff; }
+.nav-btn:disabled { opacity: 0.5; cursor: not-allowed; }

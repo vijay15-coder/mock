@@ -1,0 +1,15 @@
+.home-page { padding: 2rem; max-width: 1000px; margin: 0 auto; }
+.home-welcome { margin-bottom: 2rem; }
+.home-welcome h1 { color: #fff; font-size: 1.8rem; margin-bottom: 0.3rem; }
+.home-welcome p { color: #999; }
+.home-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem; }
+.stat-card { background: #1e1e3a; border-radius: 12px; padding: 1.5rem; text-align: center; }
+.stat-value { font-size: 2rem; font-weight: 700; color: #7c3aed; }
+.stat-label { color: #999; font-size: 0.9rem; }
+.home-actions { display: flex; gap: 1rem; margin-bottom: 2rem; }
+.start-btn { background: #7c3aed; color: #fff; border: none; padding: 0.8rem 1.5rem; border-radius: 8px; font-size: 1rem; cursor: pointer; }
+.start-btn:hover { background: #6d28d9; }
+.home-recent h2 { color: #fff; margin-bottom: 1rem; }
+.recent-list { display: flex; flex-direction: column; gap: 0.8rem; }
+.view-all-btn { background: none; border: 1px solid #555; color: #ccc; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; margin-top: 1rem; }
+.view-all-btn:hover { border-color: #7c3aed; color: #7c3aed; }

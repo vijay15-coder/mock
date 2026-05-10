@@ -1,0 +1,12 @@
+.history-page { padding: 2rem; max-width: 900px; margin: 0 auto; }
+.history-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.history-header h1 { color: #fff; }
+.history-meta { color: #999; font-size: 0.9rem; }
+.clear-btn { background: #ef4444; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
+.clear-btn:hover { background: #dc2626; }
+.history-list { display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 1.5rem; }
+.history-empty { text-align: center; color: #999; padding: 3rem; }
+.pagination { display: flex; justify-content: center; gap: 0.5rem; }
+.page-btn { background: #252540; color: #ccc; border: none; padding: 0.5rem 0.8rem; border-radius: 6px; cursor: pointer; }
+.page-btn.active { background: #7c3aed; color: #fff; }
+.page-btn:disabled { opacity: 0.5; cursor: not-allowed; }

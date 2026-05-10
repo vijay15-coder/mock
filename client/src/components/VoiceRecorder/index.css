@@ -1,0 +1,16 @@
+.voice-recorder { display: flex; flex-direction: column; align-items: center; padding: 1rem; gap: 0.8rem; }
+.recorder-controls, .preview-controls { display: flex; align-items: center; gap: 1rem; }
+.recorder-btn { display: flex; align-items: center; gap: 0.4rem; padding: 0.7rem 1.2rem; border-radius: 8px; border: none; cursor: pointer; font-size: 0.95rem; transition: all 0.2s; }
+.recorder-btn.record { background: #7c3aed; color: #fff; }
+.recorder-btn.record:hover { background: #6d28d9; }
+.recorder-btn.record:disabled { opacity: 0.5; cursor: not-allowed; }
+.recorder-btn.stop { background: #ef4444; color: #fff; border-radius: 50%; padding: 0.8rem; }
+.recorder-btn.submit { background: #22c55e; color: #fff; }
+.recorder-btn.submit:hover { background: #16a34a; }
+.recorder-btn.discard { background: #333; color: #ccc; }
+.recorder-btn.play { background: #333; color: #ccc; }
+.recording-indicator { color: #ef4444; font-weight: 600; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+.transcript-preview { background: #252540; border-radius: 8px; padding: 0.8rem 1rem; width: 100%; max-width: 600px; }
+.transcript-text { color: #ddd; font-size: 0.95rem; line-height: 1.5; }
+.interim-text { color: #999; font-style: italic; }

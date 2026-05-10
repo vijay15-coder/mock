@@ -1,0 +1,7 @@
+.code-editor-container { border-radius: 12px; overflow: hidden; background: #1e1e1e; }
+.code-editor-header { display: flex; align-items: center; gap: 1rem; padding: 0.8rem 1rem; background: #252540; }
+.code-editor-header label { color: #ccc; font-size: 0.9rem; }
+.code-editor-header select { background: #333; color: #fff; border: 1px solid #555; border-radius: 6px; padding: 0.3rem 0.6rem; }
+.code-submit-btn { margin-left: auto; display: flex; align-items: center; gap: 0.4rem; background: #7c3aed; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
+.code-submit-btn:hover { background: #6d28d9; }
+.code-submit-btn:disabled { opacity: 0.5; cursor: not-allowed; }
